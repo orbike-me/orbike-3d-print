@@ -122,3 +122,7 @@ To disconnect the drive, remove the clip (19) and the rear axle module, then pus
 ## 5. Paint the dimples
 
 Put acrylic paint into the dimples with a fine brush or a toothpick, and wipe the surface with a damp cloth straight away. The paint stays only in the dots. The front sphere has 847 dimples and the rear one 845, about 2 mm wide and 0.7 mm deep.
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

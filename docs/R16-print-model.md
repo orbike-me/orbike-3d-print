@@ -50,3 +50,7 @@ PrusaSlicer has no confirmed profile for the Creality Sermoon V1 Pro, so a custo
 - Real fits, the strength of dowels and teeth, and the friction in the drive.
 - How the surface looks where supports touched it.
 - Printing with Creality Print.
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>

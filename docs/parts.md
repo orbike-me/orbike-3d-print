@@ -62,3 +62,7 @@ Every STL file is already turned the right way up for printing. Dimensions are i
 | 62 | [62_ball_rear_L.stl](../stl/62_ball_rear_L.stl) | left half of the rear sphere | 1 | 84.0 × 78.0 × 34.0 | yes | 04 |
 | 62 | [62_ball_rear_R.stl](../stl/62_ball_rear_R.stl) | right half of the rear sphere | 1 | 84.0 × 78.0 × 34.0 | yes | 04 |
 | 70 | [70_display_stand.stl](../stl/70_display_stand.stl) | display stand | 1 | 20.0 × 92.0 × 12.9 | no | 07 |
+
+---
+
+<sub>Copyright (C) 2026 [Visaroy](https://visaroy.com). Text and pictures: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Design: [CERN-OHL-S-2.0](https://ohwr.org/cern_ohl_s_v2.txt).</sub>
