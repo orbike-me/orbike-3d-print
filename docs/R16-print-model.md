@@ -13,7 +13,7 @@
 
 ## The drive
 
-The cranks turn a crown gear, a pinion and a shaft with a ball joint. The shaft passes through the hollow rear lean pivot to the rear axle, which is why the drive also works while leaning. Version 6 itself uses a generator and an electric motor; this mechanical drive is an experiment made for the model, with gears sized for printing.
+The cranks turn a crown gear, a pinion and a shaft with a ball joint. The shaft passes through the hollow rear lean pivot to the rear axle, which is why the drive also works while leaning. Version 6 itself uses a generator and an electric motor; this mechanical drive was made for the model first, with gears sized for printing. [Version 7](https://github.com/orbike-me/docs/blob/main/reports/R18-version-7.md) of the full-size design now uses the same principle, with different parts.
 
 ## Differences from the full-size version 6
 
