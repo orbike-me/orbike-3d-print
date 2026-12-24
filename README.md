@@ -8,7 +8,7 @@
 
 A printable model of [Orbike](https://orbike.me) version 7.1 that shows how the vehicle works: the rider's seat leans, the wheels stay flat, the handlebar steers the front wheels, and the pedals turn the rear ones through a shaft in the middle of the lean joint.
 
-This is the `v7.1` branch. The simpler version 6 model is on the [`main` branch](https://github.com/orbike-me/orbike-3d-print/tree/main).
+Looking for the simpler version 6? See [earlier versions](#earlier-versions).
 
 ![Render of the assembled model: a rider in a helmet above two black spheres with white dots](docs/images/model.jpg)
 
@@ -62,6 +62,17 @@ This is the `v7.1` branch. The simpler version 6 model is on the [`main` branch]
 - [Parts list](docs/parts.md)
 - [Design report R21](docs/R21-print-model-v7.1.md): calculations, differences from the full-size design, tests and limits
 - [Version 7 of the full-size design](https://github.com/orbike-me/docs/blob/main/reports/R18-version-7.md)
+
+## Earlier versions
+
+| Print model | Parts | Drive | Files |
+| --- | --- | --- | --- |
+| **Version 7.1**, current | 102 parts on 8 plates | gears and three shafts, 4.11 wheel turns per crank turn, ratchets in the rear wheels | this page |
+| Version 6 | 88 parts on 7 plates | crown gear and one shaft, 1.43 wheel turns per crank turn, no freewheel | [`v6` branch](https://github.com/orbike-me/orbike-3d-print/tree/v6) |
+
+Version 6 is easier to build: it has fewer small gears, and its cranks need about a third of the force. Its spheres end 2 mm lower. The outside, the scale and the printing time are nearly the same. Nobody has printed either model yet.
+
+Versions 1 to 5 of the vehicle have no print model. Their [design reports](https://github.com/orbike-me/docs/blob/main/reports/README.md) show how the design changed.
 
 ## Contribute
 

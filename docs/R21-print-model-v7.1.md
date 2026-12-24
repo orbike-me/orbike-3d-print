@@ -74,7 +74,7 @@ The clutch pawls are 0.85 mm thick. A simple beam estimate gives a strain of abo
 | Body | one plate | two plates, with a guard ring for the crank gear on the right half |
 | Lower edge of the spheres | 5 mm | 7 mm |
 
-The [version 6 model](https://github.com/orbike-me/orbike-3d-print/tree/main) stays on the `main` branch.
+The [version 6 model](https://github.com/orbike-me/orbike-3d-print/tree/v6) stays available on the `v6` branch, with its own [report R16](https://github.com/orbike-me/orbike-3d-print/blob/v6/docs/R16-print-model.md).
 
 ## Checks
 
