@@ -1,10 +1,12 @@
-# Orbike 3D print model, scale 1:10
+# Orbike 3D print model, version 6, scale 1:10
 
 [![Hardware: CERN-OHL-S-2.0](https://img.shields.io/badge/hardware-CERN--OHL--S--2.0-b5efff)](LICENSE)
 [![Discord](https://img.shields.io/badge/chat-Discord-5865f2)](https://discord.gg/kVjJN4uqZz)
 [![Website](https://img.shields.io/badge/website-orbike.me-ee7a14)](https://orbike.me)
 
 A printable model of [Orbike](https://orbike.me) version 6 that shows how the vehicle works: the rider's seat leans, the wheels stay flat, the handlebar steers the front wheels, and the pedals turn the rear ones.
+
+> **This is an earlier model.** The current one is [version 7.1](https://github.com/orbike-me/orbike-3d-print), with the pedal drive of the newest design. Version 6 has fewer parts and a simpler drive, and it stays available here.
 
 ![Render of the assembled model: a rider in a helmet above two black spheres with white dots](docs/images/model.jpg)
 
