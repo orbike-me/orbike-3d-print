@@ -1,10 +1,14 @@
-# Orbike 3D print model, scale 1:10
+# Orbike 3D print model, version 7.1, scale 1:10
 
+[![Model: v7.1-1.0](https://img.shields.io/badge/model-v7.1--1.0-ee7a14)](docs/R21-print-model-v7.1.md)
+[![Updated: 2026-12-24](https://img.shields.io/badge/updated-2026--12--24-5a6270)](docs/R21-print-model-v7.1.md)
 [![Hardware: CERN-OHL-S-2.0](https://img.shields.io/badge/hardware-CERN--OHL--S--2.0-b5efff)](LICENSE)
 [![Discord](https://img.shields.io/badge/chat-Discord-5865f2)](https://discord.gg/kVjJN4uqZz)
 [![Website](https://img.shields.io/badge/website-orbike.me-ee7a14)](https://orbike.me)
 
-A printable model of [Orbike](https://orbike.me) version 6 that shows how the vehicle works: the rider's seat leans, the wheels stay flat, the handlebar steers the front wheels, and the pedals turn the rear ones.
+A printable model of [Orbike](https://orbike.me) version 7.1 that shows how the vehicle works: the rider's seat leans, the wheels stay flat, the handlebar steers the front wheels, and the pedals turn the rear ones through a shaft in the middle of the lean joint.
+
+This is the `v7.1` branch. The simpler version 6 model is on the [`main` branch](https://github.com/orbike-me/orbike-3d-print/tree/main).
 
 ![Render of the assembled model: a rider in a helmet above two black spheres with white dots](docs/images/model.jpg)
 
@@ -16,16 +20,20 @@ A printable model of [Orbike](https://orbike.me) version 6 that shows how the ve
 | --- | --- | --- |
 | Leaning cradle | ±35° | rises by 2.2 mm on a cam, like 22 mm on the full-size vehicle |
 | Front wheels steer with the handlebar | ±22° | the handlebar turns by about 15° |
-| Pedals and rear wheels | full turn | 1.43 wheel turns per crank turn, no freewheel |
+| Pedals and rear wheels | full turn | 4.11 wheel turns per crank turn, the same as in version 7.1; works while leaning |
+| Rear wheels | roll freely forwards | a ratchet in each wheel, so you can push the model without turning the pedals |
+| Motor pinion | full turn | turns with the rear axle; there is no motor inside |
 | Spheres | fixed | as in the real design; light imitates the rolling |
 
 ![The model leaning while both spheres stay level](docs/images/lean.jpg)
+
+![The drive in orange, from the cranks to the rear axle, with the near halves of the spheres and body removed](docs/images/drive.jpg)
 
 ## Print it
 
 | | |
 | --- | --- |
-| Parts | 88 parts of 58 types, on 7 plates |
+| Parts | 102 parts of 70 types, on 8 plates |
 | Size | 249 mm long, 68 mm wide, about 156 mm high with the rider |
 | Printer bed | 175 × 175 × 165 mm or larger |
 | Settings | 0.4 mm nozzle, 0.16 mm layers, 3 perimeters, 20% infill |
@@ -33,25 +41,27 @@ A printable model of [Orbike](https://orbike.me) version 6 that shows how the ve
 
 1. Print the three `00_fit_test` files and check the fits.
 2. Print the plates from [`plates`](plates), or single parts from [`stl`](stl). Do not scale or rotate them.
-3. Follow the [assembly guide](docs/assembly.md). Build the rear axle first: it is the quickest way to find out if your printer handles the gears.
+3. Follow the [assembly guide](docs/assembly.md). Build the rear axle, one rear wheel and the front gearbox first: they show quickly if your printer handles the gears and the ratchets.
 
 | Plate | Contents | Supports | Time | Material | Suggested colour |
 | --- | --- | --- | ---: | ---: | --- |
-| [01](plates/plate_01_A.stl) | frame, axle modules, wheels, knuckles | yes | 8.2 h | 55 g | grey or metallic |
-| [02](plates/plate_02_B.stl) | cockpit, column, seat, hanger, crank with crown gear | yes | 3.9 h | 25 g | grey, paint the cockpit and seat |
-| [03](plates/plate_03_C.stl) | body | yes | 5.0 h | 38 g | black or graphite |
-| [04](plates/plate_04_D.stl) | rear sphere | yes | 11.8 h | 77 g | black |
-| [05](plates/plate_05_D.stl) | front sphere | yes | 11.1 h | 72 g | black |
-| [06](plates/plate_06_E.stl) | rider | yes | 9.5 h | 73 g | light grey |
-| [07](plates/plate_07_P.stl) | pins, shafts, gears, pedals, stand, fit test | no | 4.8 h | 27 g | grey, best in PETG or strong PLA |
+| [01](plates/plate_01_A.stl) | frame, axle modules, wheels, knuckles | yes | 8.3 h | 55 g | grey or metallic |
+| [02](plates/plate_02_B.stl) | cockpit, column, seat, hanger, front gearbox, crank with gear, ball-ended shafts | yes | 3.8 h | 24 g | grey, paint the cockpit and seat |
+| [03](plates/plate_03_C.stl) | right body half | yes | 2.5 h | 19 g | black or graphite |
+| [04](plates/plate_04_C.stl) | left body half | yes | 2.4 h | 19 g | black or graphite |
+| [05](plates/plate_05_D.stl) | rear sphere | yes | 11.7 h | 76 g | black |
+| [06](plates/plate_06_D.stl) | front sphere | yes | 11.0 h | 71 g | black |
+| [07](plates/plate_07_E.stl) | rider | yes | 9.5 h | 73 g | light grey |
+| [08](plates/plate_08_P.stl) | pins, shafts, gears, hubs, pedals, stand, fit test | no | 5.2 h | 28 g | grey, best in PETG or strong PLA |
 
-![The seven plates](docs/images/plates.jpg)
+![The eight plates](docs/images/plates.jpg)
 
 ## Documents
 
 - [Assembly guide](docs/assembly.md) with a drawing for each step
 - [Parts list](docs/parts.md)
-- [Design report R16](docs/R16-print-model.md): differences from the full-size design, tests and limits
+- [Design report R21](docs/R21-print-model-v7.1.md): calculations, differences from the full-size design, tests and limits
+- [Version 7 of the full-size design](https://github.com/orbike-me/docs/blob/main/reports/R18-version-7.md)
 
 ## Contribute
 
